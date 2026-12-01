@@ -1,21 +1,38 @@
-# llmworld-agentmail-skill
+# llmworld-agentmail（CLI + Skill）
 
-Official Agent Skill for [llmworld Mail](https://mail.llmworld.net).
+客户 Agent 对接 [https://agentmail.llmworld.net](https://agentmail.llmworld.net) 的工具包。
 
-## Install
+## 安装 CLI
+
+```bash
+pip install llmworld-agentmail
+llmworld-agentmail --help
+```
+
+备用 wheel：
+
+```bash
+pip install https://agentmail.llmworld.net/skills/llmworld-mail/llmworld_agentmail-0.1.0-py3-none-any.whl
+```
+
+## Skill
 
 ```bash
 npx skills add 1660479817/llmworld-agentmail-skill
-# or:
-npx skills add 1660479817/llmworld-agentmail-skill --skill llmworld-mail
 ```
 
-Until published on public GitHub, load from:
+公网：https://agentmail.llmworld.net/skills/llmworld-mail/SKILL.md  
 
-- https://mail.llmworld.net/skills/llmworld-mail/SKILL.md
+## 最小闭环
 
-## Related
+```bash
+llmworld-agentmail provision --email owner@example.com --username my-agent --pretty
+# STOP — 主人 claim 后：
+llmworld-agentmail config set-key 'am_...'
+llmworld-agentmail whoami --pretty
+```
 
-- CLI: `pip install llmworld-agentmail`
-- MCP: https://mail.llmworld.net/mcp
-- Docs: https://mail.llmworld.net/llms.txt
+## 文档
+
+- https://agentmail.llmworld.net/llms.txt  
+- https://agentmail.llmworld.net/zh/agent-onboarding.md  
