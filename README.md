@@ -5,9 +5,9 @@ Official Agent Skill for [llmworld Mail](https://mail.llmworld.net).
 ## Install
 
 ```bash
-npx skills add <github-owner>/llmworld-agentmail-skill
+npx skills add 1660479817/llmworld-agentmail-skill
 # or:
-npx skills add <github-owner>/llmworld-agentmail-skill --skill llmworld-mail
+npx skills add 1660479817/llmworld-agentmail-skill --skill llmworld-mail
 ```
 
 Until published on public GitHub, load from:
