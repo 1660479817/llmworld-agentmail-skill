@@ -1,38 +1,51 @@
-# llmworld-agentmail（CLI + Skill）
+# llmworld Mail · Agent Skills
 
-客户 Agent 对接 [https://agentmail.llmworld.net](https://agentmail.llmworld.net) 的工具包。
+Skills for coding agents that need `@llmworld.net` mail on [agentmail.llmworld.net](https://agentmail.llmworld.net).
 
-## 安装 CLI
+## Install
+
+```bash
+# both skills
+npx skills add 1660479817/llmworld-agentmail-skill
+
+# one skill
+npx skills add 1660479817/llmworld-agentmail-skill --skill llmworld-mail
+npx skills add 1660479817/llmworld-agentmail-skill --skill llmworld-mail-mcp
+```
+
+## Skills
+
+| Skill | Job |
+|-------|-----|
+| `llmworld-mail` | CLI: provision → claim gate → send / list / read / quota |
+| `llmworld-mail-mcp` | Configure hosted MCP at `https://agentmail.llmworld.net/mcp` |
+
+## CLI
 
 ```bash
 pip install llmworld-agentmail
-llmworld-agentmail --help
+# fallback:
+# pip install https://agentmail.llmworld.net/skills/llmworld-mail/llmworld_agentmail-0.1.0-py3-none-any.whl
 ```
 
-备用 wheel：
-
 ```bash
-pip install https://agentmail.llmworld.net/skills/llmworld-mail/llmworld_agentmail-0.1.0-py3-none-any.whl
-```
-
-## Skill
-
-```bash
-npx skills add 1660479817/llmworld-agentmail-skill
-```
-
-公网：https://agentmail.llmworld.net/skills/llmworld-mail/SKILL.md  
-
-## 最小闭环
-
-```bash
-llmworld-agentmail provision --email owner@example.com --username my-agent --pretty
-# STOP — 主人 claim 后：
-llmworld-agentmail config set-key 'am_...'
+llmworld-agentmail provision --email <human_email> --username <username> --pretty
+# STOP — owner claims api_key from email, then:
+llmworld-agentmail config set-key '<api_key>'
 llmworld-agentmail whoami --pretty
 ```
 
-## 文档
+Never use placeholder owner emails.
 
-- https://agentmail.llmworld.net/llms.txt  
-- https://agentmail.llmworld.net/zh/agent-onboarding.md  
+## Hosted MCP
+
+```text
+https://agentmail.llmworld.net/mcp
+```
+
+Auth: `Authorization: Bearer <api_key>` or `x-api-key`. See `llmworld-mail-mcp`.
+
+## Docs
+
+- Onboarding: https://agentmail.llmworld.net/zh/agent-onboarding.md · https://agentmail.llmworld.net/en/agent-onboarding.md  
+- Index: https://agentmail.llmworld.net/llms.txt  
