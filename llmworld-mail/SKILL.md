@@ -3,8 +3,7 @@ name: llmworld-mail
 description: >-
   Operate llmworld Mail from a shell with the llmworld-agentmail CLI. Use when
   the user wants commands to provision an @llmworld.net inbox, save a claimed
-  API key, list inboxes, send or read mail, or check send quota. Do not use for
-  MCP connection setup alone — use llmworld-mail-mcp for that.
+  API key, list inboxes, send or read mail, or check send quota.
 ---
 
 # llmworld Mail CLI
@@ -102,5 +101,4 @@ On HTTP `429`, check quota and back off.
 
 ## Related
 
-- Hosted MCP setup: skill `llmworld-mail-mcp`
 - Onboarding: https://agentmail.llmworld.net/en/agent-onboarding.md

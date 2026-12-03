@@ -1,6 +1,6 @@
 {
   "name": "llmworld-agentmail-skill",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
-  "description": "Agent skills for llmworld Mail (CLI + hosted MCP)"
+  "description": "Agent skill for llmworld Mail (CLI)"
 }

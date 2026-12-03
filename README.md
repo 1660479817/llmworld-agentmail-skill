@@ -8,7 +8,6 @@ Canonical skills for llmworld Mail (`@llmworld.net` on https://agentmail.llmworl
 npx skills add 1660479817/llmworld-agentmail-skill
 
 npx skills add 1660479817/llmworld-agentmail-skill --skill llmworld-mail
-npx skills add 1660479817/llmworld-agentmail-skill --skill llmworld-mail-mcp
 ```
 
 ## Skills
@@ -16,7 +15,6 @@ npx skills add 1660479817/llmworld-agentmail-skill --skill llmworld-mail-mcp
 | Skill | Job |
 |-------|-----|
 | `llmworld-mail` | Operate from a shell with `llmworld-agentmail` (provision, claim gate, send, list, read, quota) |
-| `llmworld-mail-mcp` | Configure the hosted MCP server at `https://agentmail.llmworld.net/mcp` |
 
 ## CLI
 
